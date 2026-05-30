@@ -1,0 +1,35 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# EfficientToolKit — Python dependencies
+# Tested on Python 3.12 | pandas 3.0.3
+#
+# pandas 2.0+ introduced Copy-on-Write (CoW). All pandas calls in this
+# codebase have been updated to be CoW-compatible (no inplace on copies).
+# Do NOT downgrade pandas below 2.0.0.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Core data / Excel ─────────────────────────────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.0.10          # xlsx read/write engine for pandas
+xlrd>=2.0.1               # .xls (legacy) read engine for pandas
+XlsxWriter>=3.0.0         # Excel write engine used by GST JSON → Excel tools
+
+# ── PDF ───────────────────────────────────────────────────────────────────────
+PyPDF2>=3.0.1             # split / combine / encrypt / decrypt / sort PDFs
+fpdf2>=2.7.0              # create blank page for combine_pdf odd/even mode
+
+# ── Word / Office ─────────────────────────────────────────────────────────────
+python-docx>=0.8.11       # docx creation; also required by docxtpl
+docxtpl>=0.16.0           # bulk_mail_merge — Jinja2 templating for .docx files
+
+# ── Text utilities ────────────────────────────────────────────────────────────
+emoji>=2.2.0              # detect_emoji_in_file
+
+# ── Security / Encryption ─────────────────────────────────────────────────────
+cryptography>=41.0.0      # Fernet symmetric encryption for license.json
+
+# ── GUI ───────────────────────────────────────────────────────────────────────
+customtkinter>=5.2.0      # modern dark-themed Tkinter GUI framework
+
+# ── Development / testing (not needed in production) ─────────────────────────
+pytest>=7.0.0

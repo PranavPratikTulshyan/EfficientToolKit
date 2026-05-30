@@ -1,0 +1,102 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# EfficientToolKit — .gitignore
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── Python ────────────────────────────────────────────────────────────────────
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+.env/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+*.env
+*.env.local
+secrets.py
+
+# ── pytest / test artefacts ───────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# Test fixture output — all files in tests/fixtures/ are auto-generated
+# by conftest.py before each test run. No need to commit them.
+tests/fixtures/
+
+# ── Build / distribution ──────────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+*.whl
+
+# PyInstaller compiled executables (large binaries — distribute separately)
+*.exe
+*.app
+
+# ── IDE / Editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ── Office / Excel including lock files (created when a file is open in Excel/Word) ──────
+*.xlsx
+*.xls
+*.xlsm
+*.docx
+*.doc
+*.pptx
+*.csv
+*.zip
+*.pdf
+~$*.zip
+~$*.csv
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+~$*.docx
+~$*.doc
+~$*.pptx
+~$*.pdf
+
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Jupyter (if notebooks are ever added) ────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+
+# ── Uer defined ─────────────────────────────────────────────────────────────────────
+sample_test_files/
+tools-output/
